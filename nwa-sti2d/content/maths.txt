@@ -1,0 +1,207 @@
+category: Maths
+title: Derivees usuelles
+keywords: derivee, derivation, f'
+
+(x^n)' = n x^(n-1)
+(e^x)' = e^x
+(ln x)' = 1/x
+(sin x)' = cos x
+(cos x)' = -sin x
+(k)' = 0
+---
+category: Maths
+title: Regles de derivation
+keywords: derivee, produit, quotient, composee
+
+(u+v)' = u' + v'
+(k u)' = k u'
+(u v)' = u'v + u v'
+(1/v)' = -v' / v^2
+(u/v)' = (u'v - u v') / v^2
+(e^u)' = u' e^u
+(ln u)' = u' / u
+(u^n)' = n u' u^(n-1)
+---
+category: Maths
+title: Tangente
+keywords: tangente, equation, derivee
+
+Tangente en a :
+y = f'(a) (x - a) + f(a)
+
+f'(a) = coefficient directeur
+---
+category: Maths
+title: Primitives usuelles
+keywords: primitive, integrale
+
+f(x)      ->  F(x)
+k         ->  k x
+x^n       ->  x^(n+1) / (n+1)
+(valable pour n different de -1)
+1/x       ->  ln|x|
+e^x       ->  e^x
+cos x     ->  sin x
+sin x     ->  -cos x
+u' e^u    ->  e^u
+u' / u    ->  ln|u|
+---
+category: Maths
+title: Calcul integral
+keywords: integrale, aire, valeur moyenne
+
+Integrale de a a b de f(x) dx
+ = F(b) - F(a)
+
+Valeur moyenne de f sur [a ; b] :
+ m = 1/(b-a) x integrale de f
+
+Aire sous la courbe (f >= 0)
+Linearite : somme et k f se separent
+---
+category: Maths
+title: Exponentielle
+keywords: exponentielle, exp, e^x
+
+e^0 = 1       e^1 = e = 2,718...
+e^(a+b) = e^a x e^b
+e^(a-b) = e^a / e^b
+(e^a)^n = e^(n a)
+e^x > 0 pour tout x
+Croissante sur R
+Limites : e^x -> +inf en +inf
+          e^x -> 0 en -inf
+---
+category: Maths
+title: Logarithme neperien
+keywords: ln, logarithme
+
+ln(1) = 0       ln(e) = 1
+ln(ab) = ln a + ln b
+ln(a/b) = ln a - ln b
+ln(a^n) = n ln a
+ln(e^x) = x     e^(ln x) = x
+Defini pour x > 0, croissante
+log(x) = ln(x) / ln(10)
+---
+category: Maths
+title: Equation differentielle y'=ay
+keywords: equation differentielle, y', solution
+
+y' = a y
+Solutions : y(x) = C e^(a x)
+C = y(0)
+
+y' = a y + b
+Solutions : y = C e^(a x) - b/a
+(a different de 0)
+---
+category: Maths
+title: Equation differentielle y'+ay=b
+keywords: equation differentielle, RC, charge
+
+y' + a y = b
+Solutions : y = C e^(-a x) + b/a
+
+Condition initiale y(x0)=y0
+donne la valeur de C.
+---
+category: Maths
+title: Nombres complexes (forme algebrique)
+keywords: complexe, conjugue, module, i
+
+i^2 = -1
+z = a + i b
+Re(z) = a      Im(z) = b
+Conjugue : z* = a - i b
+z z* = a^2 + b^2
+Module : |z| = racine(a^2 + b^2)
+---
+category: Maths
+title: Nombres complexes (forme polaire)
+keywords: complexe, argument, exponentielle, polaire
+
+z = r (cos t + i sin t) = r e^(i t)
+r = |z|      t = arg(z)
+a = r cos t       b = r sin t
+tan t = b / a   (attention au signe)
+|z1 z2| = |z1| |z2|
+arg(z1 z2) = arg z1 + arg z2
+arg(z1 / z2) = arg z1 - arg z2
+---
+category: Maths
+title: Suites arithmetiques
+keywords: suite, raison, arithmetique
+
+u(n+1) = u(n) + r
+u(n) = u(0) + n r
+u(n) = u(p) + (n-p) r
+Somme : S = nombre de termes
+ x (1er + dernier) / 2
+---
+category: Maths
+title: Suites geometriques
+keywords: suite, raison, geometrique
+
+u(n+1) = q u(n)
+u(n) = u(0) x q^n
+Somme des termes de u(0) a u(n):
+ S = u(0) (1 - q^(n+1)) / (1 - q)
+ (q different de 1)
+|q| < 1 : u(n) tend vers 0
+---
+category: Maths
+title: Trigonometrie
+keywords: cosinus, sinus, tangente, angle
+
+cos^2 t + sin^2 t = 1
+tan t = sin t / cos t
+cos(-t) = cos t   sin(-t) = -sin t
+Valeurs :  0    30   45   60   90
+ cos : 1  r3/2  r2/2  1/2   0
+ sin : 0  1/2   r2/2  r3/2  1
+(r = racine)    pi rad = 180 deg
+---
+category: Maths
+title: Probabilites
+keywords: probabilite, evenement, conditionnelle
+
+0 <= P(A) <= 1
+P(non A) = 1 - P(A)
+P(A ou B) = P(A)+P(B)-P(A et B)
+P(A et B) = P(A) x P_A(B)
+P_A(B) = P(A et B) / P(A)
+Independants : P(A et B)=P(A)P(B)
+---
+category: Maths
+title: Loi binomiale
+keywords: binomiale, probabilite, bernoulli
+
+n epreuves, succes de proba p
+P(X=k) = C(n,k) p^k (1-p)^(n-k)
+Esperance E(X) = n p
+Variance V(X) = n p (1-p)
+Ecart type = racine(V)
+C(n,k) = n! / (k! (n-k)!)
+---
+category: Maths
+title: Loi normale
+keywords: normale, gauss, ecart type
+
+X suit N(m ; s^2)
+m = moyenne      s = ecart type
+P(m-s <= X <= m+s)   = 0,68
+P(m-2s <= X <= m+2s) = 0,95
+P(m-3s <= X <= m+3s) = 0,997
+Courbe en cloche, symetrique en m
+---
+category: Maths
+title: Statistiques
+keywords: moyenne, mediane, ecart type, quartile
+
+Moyenne = somme des valeurs / effectif
+Mediane : separe en 2 groupes egaux
+Q1 : 25 %      Q3 : 75 %
+Ecart interquartile = Q3 - Q1
+Variance V = moyenne des (x - moy)^2
+Ecart type s = racine(V)

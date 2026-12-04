@@ -1,0 +1,248 @@
+category: SIN
+title: Binaire et puissances de 2
+keywords: binaire, conversion, bit, octet, base 2
+
+Poids : 128 64 32 16 8 4 2 1
+Decimal -> binaire :
+ divisions successives par 2,
+ on lit les restes de bas en haut.
+Binaire -> decimal : somme des poids
+ ou le bit vaut 1.
+1 octet = 8 bits : 0 a 255
+n bits : 2^n valeurs (0 a 2^n - 1)
+---
+category: SIN
+title: Hexadecimal
+keywords: hexadecimal, hexa, base 16, conversion
+
+Chiffres : 0-9 puis A=10 B=11 C=12
+ D=13 E=14 F=15
+1 chiffre hexa = 4 bits
+Binaire -> hexa : groupes de 4 bits
+ 1010 0111 -> A7
+0xFF = 255      0x10 = 16
+---
+category: SIN
+title: Complement a 2
+keywords: signe, negatif, complement a deux, entier relatif
+
+Sur n bits : de -2^(n-1) a 2^(n-1)-1
+ 8 bits : -128 a +127
+Le bit de poids fort = signe
+Oppose d'un nombre :
+ 1) inverser tous les bits
+ 2) ajouter 1
+Addition normale, on ignore la retenue
+---
+category: SIN
+title: Codage ASCII
+keywords: ascii, caractere, texte, unicode, utf-8
+
+1 caractere ASCII = 7 bits (1 octet)
+'0' = 48     '9' = 57
+'A' = 65     'Z' = 90
+'a' = 97     'z' = 122
+Espace = 32
+Minuscule = majuscule + 32
+UTF-8 : accents, 1 a 4 octets
+---
+category: SIN
+title: Algebre de Boole
+keywords: boole, logique, de morgan, et, ou, non
+
+a . 1 = a      a + 0 = a
+a . 0 = 0      a + 1 = 1
+a . a = a      a + a = a
+a . /a = 0     a + /a = 1
+/(/a) = a
+De Morgan :
+ /(a . b) = /a + /b
+ /(a + b) = /a . /b
+(. = ET   + = OU   / = NON)
+---
+category: SIN
+title: Portes logiques
+keywords: ET, OU, NON, XOR, NAND, NOR, table de verite
+
+ET   : 1 seulement si a=1 et b=1
+OU   : 0 seulement si a=0 et b=0
+NON  : inverse
+XOR  : 1 si a et b differents
+NAND : NON(ET)     NOR : NON(OU)
+Demi-additionneur :
+ somme = a XOR b   retenue = a ET b
+---
+category: SIN
+title: Conversion analogique-numerique
+keywords: CAN, quantum, resolution, convertisseur
+
+Quantum : q = Vref / 2^n
+Nombre N = partie entiere de Vin / q
+Vin ~ N x q
+Plus n est grand, plus c'est precis
+Arduino Uno : 10 bits, Vref = 5 V
+ q = 5 / 1024 = 4,9 mV
+---
+category: SIN
+title: Echantillonnage (Shannon)
+keywords: shannon, echantillonnage, frequence, nyquist
+
+Condition : fe >= 2 x f max
+fe = frequence d'echantillonnage
+Te = 1 / fe
+Sinon : repliement de spectre
+Debit numerique = fe x n bits
+ (n = bits par echantillon)
+---
+category: SIN
+title: Memoire et debit
+keywords: octet, ko, mo, debit, taille, bit/s
+
+1 octet = 8 bits
+1 ko = 1000 o     1 Mo = 1000 ko
+1 Kio = 1024 o    1 Mio = 1024 Kio
+Debit D = taille / duree
+Duree = taille / debit
+Attention : debit en bit/s,
+ taille en octets (x 8)
+---
+category: SIN
+title: Liaison serie UART
+keywords: UART, serie, baud, RS232, asynchrone
+
+2 fils de donnees : TX et RX + masse
+Asynchrone : pas d'horloge
+Trame 8N1 : 1 start + 8 bits
+ + 1 stop = 10 bits par octet
+Vitesse en bauds (ex : 9600)
+Octets/s = baud / 10
+---
+category: SIN
+title: Bus I2C
+keywords: I2C, SDA, SCL, bus, maitre, esclave
+
+2 fils : SDA (donnees) et SCL (horloge)
+Un maitre, plusieurs esclaves
+Adresse de l'esclave : 7 bits
+Resistances de tirage (pull-up)
+Reponse de l'esclave : bit ACK
+---
+category: SIN
+title: Bus SPI
+keywords: SPI, MOSI, MISO, SCK, CS
+
+4 fils : MOSI, MISO, SCK, CS
+SCK : horloge du maitre
+MOSI : maitre vers esclave
+MISO : esclave vers maitre
+CS : choix de l'esclave (actif a 0)
+Plus rapide que I2C
+---
+category: SIN
+title: Adresse IP et masque
+keywords: IP, reseau, masque, sous-reseau, ipv4, cidr
+
+IPv4 : 4 octets (32 bits)
+ 192.168.1.20
+Adresse reseau = IP ET masque
+/24 = 255.255.255.0
+Machines : 2^k - 2   (k bits d'hote)
+ /24 -> 254 machines
+Adresse de diffusion : hote a 1
+---
+category: SIN
+title: Reseaux et ports
+keywords: TCP, UDP, http, https, ports, modele osi
+
+Couches : physique, liaison,
+ reseau (IP), transport (TCP/UDP),
+ application
+Ports : HTTP 80, HTTPS 443
+ SSH 22, DNS 53, FTP 21
+TCP : fiable, UDP : rapide
+Wi-Fi 2,4 GHz et 5 GHz
+---
+category: SIN
+title: MLI / PWM
+keywords: MLI, PWM, rapport cyclique, moteur, variation
+
+Rapport cyclique : alpha = t on / T
+T = 1 / f
+Tension moyenne : U moy = alpha x U
+Arduino : analogWrite(pin, 0..255)
+ alpha = valeur / 255
+Sert a varier vitesse, luminosite
+---
+category: SIN
+title: LED et resistance
+keywords: LED, resistance de protection, diode
+
+R = (Valim - Vled) / I
+LED rouge : Vled ~ 2 V
+LED bleue/blanche : ~ 3 V
+Courant : environ 10 a 20 mA
+Exemple : (5 - 2) / 0,015 = 200 ohm
+Choisir la valeur normalisee au-dessus
+---
+category: SIN
+title: Arduino Uno
+keywords: arduino, uno, microcontroleur, pin, digitalWrite
+
+setup() : une fois au demarrage
+loop() : en boucle
+pinMode(pin, OUTPUT ou INPUT)
+digitalWrite(pin, HIGH ou LOW)
+digitalRead(pin)
+analogRead(A0) : 0 a 1023
+analogWrite(pin, 0..255) : broches ~
+Alimentation 5 V, ATmega328P
+---
+category: SIN
+title: Capteurs
+keywords: capteur, analogique, TOR, conditionnement
+
+TOR : sortie 0 ou 1 (tout ou rien)
+Analogique : tension proportionnelle
+Numerique : trame (I2C, SPI...)
+Sensibilite : variation sortie
+ / variation grandeur mesuree
+Conditionnement : adapter le signal
+ avant le CAN
+---
+category: SIN
+title: Algorithmique
+keywords: algorithme, boucle, condition, variable, structure
+
+Variable : nom + type
+Si ... alors ... sinon ...
+Tant que condition : repeter
+Pour i de 1 a n : repeter n fois
+Fonction : entrees -> sortie
+Tester les cas limites
+Organigramme : losange = test
+---
+category: SIN
+title: Python : bases
+keywords: python, liste, boucle, fonction, def, for, while
+
+x = 5          # affectation
+if x > 3:  /  elif  /  else:
+for i in range(10):   (0 a 9)
+while x > 0:
+def f(a, b):  return a + b
+liste = [1, 2, 3]   liste[0] = 1
+len(liste)   liste.append(4)
+// division entiere   % reste
+---
+category: SIN
+title: Machine a etats
+keywords: etat, transition, automate, grafcet
+
+Etat : situation stable du systeme
+Transition : changement d'etat
+ declenche par un evenement
+ (condition sur capteur, temps...)
+Etat initial + etats suivants
+Grafcet : etapes, transitions,
+ actions
+Un seul etat actif a la fois

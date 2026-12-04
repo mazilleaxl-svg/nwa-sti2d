@@ -1,0 +1,183 @@
+category: Physique-chimie
+title: Loi d'Ohm
+keywords: ohm, tension, resistance, courant
+
+U = R x I
+U en volts (V)
+R en ohms
+I en amperes (A)
+Resistances en serie : R = R1 + R2
+En parallele : 1/R = 1/R1 + 1/R2
+---
+category: Physique-chimie
+title: Puissance et energie electriques
+keywords: puissance, energie, joule, watt, kwh
+
+P = U x I     (W)
+P = R x I^2 = U^2 / R
+E = P x t     (J si t en s)
+1 kWh = 3,6 x 10^6 J
+Effet Joule : E = R I^2 t
+---
+category: Physique-chimie
+title: Lois de Kirchhoff
+keywords: noeud, maille, kirchhoff, courant, tension
+
+Loi des noeuds :
+ somme des I entrants =
+ somme des I sortants
+Loi des mailles :
+ somme des tensions dans une maille = 0
+---
+category: Physique-chimie
+title: Diviseur de tension
+keywords: diviseur, tension, resistances
+
+R1 et R2 en serie, tension totale U :
+U2 = U x R2 / (R1 + R2)
+
+Diviseur de courant (parallele) :
+I1 = I x R2 / (R1 + R2)
+---
+category: Physique-chimie
+title: Condensateur et circuit RC
+keywords: condensateur, RC, charge, decharge, tau
+
+Q = C x U       C en farads
+Constante de temps : tau = R x C
+Charge : u(t) = E (1 - e^(-t/tau))
+Decharge : u(t) = E e^(-t/tau)
+Regime etabli apres 5 tau
+Energie : W = 1/2 C U^2
+---
+category: Physique-chimie
+title: Bobine et circuit RL
+keywords: bobine, inductance, RL
+
+u = L di/dt       L en henrys
+tau = L / R
+Etablissement :
+ i(t) = (E/R)(1 - e^(-t/tau))
+Energie : W = 1/2 L I^2
+---
+category: Physique-chimie
+title: Signal sinusoidal
+keywords: alternatif, frequence, periode, valeur efficace
+
+u(t) = Umax sin(2 pi f t + phi)
+f = 1 / T       f en Hz
+U efficace = Umax / racine(2)
+Secteur : 230 V eff, 50 Hz
+omega = 2 pi f   (rad/s)
+---
+category: Physique-chimie
+title: Rendement et bilan de puissance
+keywords: rendement, pertes, puissance
+
+eta = P utile / P absorbee
+eta est entre 0 et 1 (ou en %)
+P absorbee = P utile + P pertes
+Chaine de rendements :
+ eta total = eta1 x eta2 x eta3
+---
+category: Physique-chimie
+title: Chaleur et temperature
+keywords: chaleur, thermique, capacite thermique, Q
+
+Q = m c (T finale - T initiale)
+Q en J, m en kg
+c en J/(kg.K)
+Eau : c = 4180 J/(kg.K)
+T(K) = T(deg C) + 273,15
+Changement d'etat : Q = m L
+---
+category: Physique-chimie
+title: Transferts thermiques
+keywords: conduction, flux, resistance thermique
+
+Flux thermique : phi = Q / t   (W)
+Conduction (paroi) :
+ phi = lambda S (T1 - T2) / e
+Resistance thermique :
+ R = e / (lambda S)
+phi = (T1 - T2) / R
+---
+category: Physique-chimie
+title: Mouvement et vitesse
+keywords: vitesse, acceleration, cinematique
+
+v = d / t      (m/s)
+1 m/s = 3,6 km/h
+MRU : x = v t + x0
+MRUA : v = a t + v0
+ x = 1/2 a t^2 + v0 t + x0
+Rotation : v = omega x R
+---
+category: Physique-chimie
+title: Forces et travail
+keywords: force, travail, poids, newton
+
+Poids : P = m g    (g = 9,81 N/kg)
+Travail : W = F x d x cos(angle)
+Puissance mecanique : P = F x v
+Principe fondamental :
+ somme des forces = m x a
+---
+category: Physique-chimie
+title: Energies mecaniques
+keywords: energie cinetique, potentielle, mecanique
+
+Ec = 1/2 m v^2
+Epp = m g h
+Em = Ec + Epp
+Em constante sans frottement
+Variation d'Ec = somme des travaux
+---
+category: Physique-chimie
+title: Rotation, couple et puissance
+keywords: couple, moteur, vitesse angulaire, tr/min
+
+omega = 2 pi N / 60    (N en tr/min)
+P = C x omega      (C en N.m)
+Moment d'une force : M = F x d
+Equilibre : somme des moments = 0
+---
+category: Physique-chimie
+title: Pression et fluides
+keywords: pression, pascal, hydrostatique, debit
+
+p = F / S        (Pa = N/m^2)
+1 bar = 10^5 Pa
+Hydrostatique : p2 - p1 = rho g h
+Debit volumique : Q = S x v
+Conservation : S1 v1 = S2 v2
+---
+category: Physique-chimie
+title: Ondes
+keywords: onde, longueur d'onde, celerite, frequence
+
+v = lambda x f
+Son dans l'air : environ 340 m/s
+Lumiere dans le vide : 3,00 x 10^8 m/s
+Niveau sonore : L = 10 log(I / I0)
++ 3 dB = intensite x 2
+---
+category: Physique-chimie
+title: Quantite de matiere
+keywords: mole, masse molaire, concentration, n
+
+n = m / M     n en mol, M en g/mol
+C = n / V     C en mol/L
+Gaz parfait : p V = n R T
+ R = 8,31 SI
+Volume molaire (25 deg C) : 24 L/mol
+---
+category: Physique-chimie
+title: pH et solutions
+keywords: pH, acide, base, concentration
+
+pH = -log [H3O+]
+[H3O+] = 10^(-pH)
+pH < 7 acide, pH = 7 neutre
+pH > 7 basique
+Dilution : C1 V1 = C2 V2

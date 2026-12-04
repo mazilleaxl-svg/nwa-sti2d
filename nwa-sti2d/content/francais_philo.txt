@@ -1,0 +1,51 @@
+category: Francais-Philo
+title: Figures de style
+keywords: metaphore, comparaison, antithese, hyperbole, anaphore
+
+Comparaison : outil (comme, tel...)
+Metaphore : comparaison sans outil
+Antithese : opposition de 2 idees
+Hyperbole : exageration
+Anaphore : repetition en debut de phrase
+Euphemisme : adoucir une realite
+Litote : dire peu pour suggerer plus
+Oxymore : 2 mots contraires accoles
+Personnification : humaniser une chose
+Gradation : ordre croissant ou non
+---
+category: Francais-Philo
+title: Commentaire de texte
+keywords: commentaire, methode, analyse, texte
+
+1) Introduction : auteur, epoque,
+ genre, situation, projet de lecture
+2) Developpement en 2 ou 3 axes
+ chaque axe : idee + citation
+ + analyse (procedes, effet)
+3) Conclusion : bilan + ouverture
+Toujours citer le texte pour prouver
+---
+category: Francais-Philo
+title: Dissertation (methode)
+keywords: dissertation, plan, probleme, philosophie
+
+Introduction :
+ accroche, definition des termes,
+ probleme, annonce du plan
+Plan : these, antithese, synthese
+ ou plan dialectique en 3 parties
+Chaque partie : idee, argument,
+ exemple precis
+Conclusion : reponse nette au probleme
+---
+category: Francais-Philo
+title: Argumenter
+keywords: argument, exemple, connecteurs, logique
+
+These : l'idee defendue
+Argument : raison qui la soutient
+Exemple : fait precis qui l'illustre
+Connecteurs :
+ d'abord, ensuite, enfin
+ en effet, car, donc, pourtant
+ certes ... mais, cependant

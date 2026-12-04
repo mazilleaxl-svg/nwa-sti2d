@@ -1,0 +1,61 @@
+category: Anglais
+title: Present perfect
+keywords: present perfect, have, since, for, grammaire
+
+have / has + participe passe
+I have worked here for 2 years.
+She has lived here since 2020.
+for = duree      since = point de depart
+Utilise pour un lien avec le present
+Pas de date precise (yesterday...)
+---
+category: Anglais
+title: Conditionnel (if)
+keywords: if, conditional, would, will, grammaire
+
+Type 1 : If + present, will + verbe
+ If it rains, we will stay.
+Type 2 : If + preterit, would + verbe
+ If I had time, I would help.
+Type 3 : If + past perfect,
+ would have + participe passe
+---
+category: Anglais
+title: Verbes irreguliers
+keywords: verbes irreguliers, preterit, participe
+
+be     was/were   been
+have   had        had
+do     did        done
+go     went       gone
+make   made       made
+see    saw        seen
+take   took       taken
+build  built      built
+write  wrote      written
+---
+category: Anglais
+title: Connecteurs logiques
+keywords: however, therefore, although, linking words
+
+however : cependant
+therefore : donc
+moreover : de plus
+although : bien que
+because : parce que
+despite : malgre
+first, then, finally : ordre
+on the one hand ... on the other hand
+---
+category: Anglais
+title: Vocabulaire technique
+keywords: vocabulaire, energie, durable, sustainable, ETLV
+
+renewable energy : energie renouvelable
+solar panel : panneau solaire
+wind turbine : eolienne
+sustainable : durable
+carbon footprint : empreinte carbone
+greenhouse gas : gaz a effet de serre
+efficiency : rendement, efficacite
+device : appareil      sensor : capteur

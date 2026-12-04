@@ -1,0 +1,75 @@
+category: Techno commune
+title: Chaine d'energie
+keywords: chaine, energie, alimenter, distribuer, convertir
+
+Alimenter -> Distribuer
+ -> Convertir -> Transmettre
+ -> Actionneur
+
+Exemple : batterie, variateur,
+moteur, reducteur, roue.
+---
+category: Techno commune
+title: Chaine d'information
+keywords: acquerir, traiter, communiquer, capteur
+
+Acquerir -> Traiter
+ -> Communiquer
+
+Capteur, carte de commande,
+interface homme-machine.
+Les deux chaines forment un
+systeme automatise.
+---
+category: Techno commune
+title: Reducteur de vitesse
+keywords: reducteur, rapport, engrenage, poulie
+
+Rapport : k = N sortie / N entree
+ = Z entree / Z sortie
+Couple : C s = C e / k x eta
+Engrenage : Z = nombre de dents
+Module m : d = m x Z
+---
+category: Techno commune
+title: Resistance des materiaux
+keywords: contrainte, traction, flexion, RDM
+
+Contrainte normale : s = F / S
+Loi de Hooke : s = E x epsilon
+epsilon = allongement relatif
+ = delta L / L
+Condition : s <= s limite / coefficient
+Coefficient de securite : s lim / s max
+---
+category: Techno commune
+title: Developpement durable
+keywords: eco-conception, cycle de vie, ACV
+
+3 piliers : social, economique,
+environnemental
+Analyse du cycle de vie (ACV) :
+ extraction, fabrication, transport,
+ usage, fin de vie
+Recycler, reduire, reutiliser.
+---
+category: Techno commune
+title: Energies renouvelables
+keywords: solaire, eolien, photovoltaique, rendement
+
+Photovoltaique : P = S x E x eta
+ E = eclairement (W/m^2)
+Eolien : P = 1/2 rho S v^3 x eta
+Limite de Betz : eta <= 59 %
+Hydraulique : P = rho g h Q x eta
+---
+category: Techno commune
+title: Diagrammes SysML
+keywords: sysml, bdd, ibd, exigences, cas d'utilisation
+
+Exigences : besoins a respecter
+Cas d'utilisation : acteurs et usages
+BDD : blocs du systeme
+IBD : liaisons entre les blocs
+Sequence : echanges dans le temps
+Etats : comportement du systeme

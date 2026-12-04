@@ -1,0 +1,35 @@
+category: Histoire-Geo
+title: Dates cles apres 1945
+keywords: chronologie, dates, guerre froide, ONU
+
+1945 : fin de la 2e guerre mondiale,
+ creation de l'ONU
+1947 : debut de la guerre froide
+1957 : traite de Rome (CEE)
+1989 : chute du mur de Berlin
+1991 : fin de l'URSS
+1992 : traite de Maastricht
+2002 : l'euro en circulation
+---
+category: Histoire-Geo
+title: Construction europeenne
+keywords: europe, UE, CECA, euro, traite, brexit
+
+1951 : CECA (charbon et acier)
+1957 : CEE (traite de Rome)
+1992 : Maastricht, Union europeenne
+1995 : accords de Schengen en vigueur
+2002 : billets et pieces en euros
+2020 : Royaume-Uni quitte l'UE
+---
+category: Histoire-Geo
+title: Analyser un document
+keywords: document, methode, source, analyse
+
+Presenter : nature, auteur, date,
+ destinataire, contexte
+Comprendre : idee principale,
+ ce que dit le document
+Critiquer : point de vue de l'auteur,
+ limites, fiabilite
+Toujours croiser avec ses connaissances
